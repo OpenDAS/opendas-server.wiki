@@ -47,3 +47,11 @@ It can be used to acquire datas for any software or any combination of softwares
    1. [wiki:OpendasExShipValidPl Shipping validation with parcel label]
  I. External Links
    1. [http://sourceforge.net/projects/opendas/ Sourceforge]
+
+== Starting Points ==
+ * TracGuide --  Built-in Documentation
+ * [http://trac.edgewall.org/ The Trac project] -- Trac Open Source Project
+ * [http://trac.edgewall.org/wiki/TracFaq Trac FAQ] -- Frequently Asked Questions
+ * TracSupport --  Trac Support
+
+For a complete list of local wiki pages, see TitleIndex.
