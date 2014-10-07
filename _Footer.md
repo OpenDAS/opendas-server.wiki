@@ -1,0 +1,1 @@
+<a target='_blank' href="https://plus.google.com/102685483554353911968" rel="publisher">Find us on Google+</a>
