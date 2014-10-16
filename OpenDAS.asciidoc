@@ -1,3 +1,0 @@
-OpenDAS is an "Open Data Acquisition System" and a new software intended for industrial use. [[BR]]This is the easiest software to acquire datas for industry and logistic and above all, this is a '''universal software''': OpenDAS has been thought as a universal acquisition system. 
-
-It can be used to acquire datas for any software or any combination of softwares.[[BR]]You can use data from an HR system and send it to an ERP system. You can also mix datas coming from two softwares in order to use them in a unified business procedure.
