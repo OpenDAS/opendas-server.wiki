@@ -16,4 +16,5 @@
 
 ### Starting up
     cd ~/workspace/opendas/server/
+    ant -buildfile build.xml
     java -jar bin/opendas-server.jar config/opendas-server.conf
