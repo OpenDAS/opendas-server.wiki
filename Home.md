@@ -1,7 +1,7 @@
 ### Pull up from Github
-    mkdir -p ~/workspace/opendas/server ( Eclipse Workspace )
-    cd ~/workspace/opendas/server
-    git clone https://github.com/OpenDAS/opendas-server.git  
+    mkdir -p ~/workspace/opendas/ ( Eclipse Workspace )
+    cd ~/workspace/opendas/
+    git clone https://github.com/OpenDAS/opendas-server.git server  
 
 ### Configuration
     JMSUrl: tcp://127.0.0.1:61616
